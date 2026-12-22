@@ -1,31 +1,77 @@
 # Awesome Terms & Privacy Red Flags
 
-> A curated list of red flags in software and service agreements: Terms of Service, Privacy Policy, EULA, DPA, Acceptable Use Policy, and related documents.
+> A curated list of red flags in the agreements we accept: Terms of Service, Privacy Policy, EULA, DPA, Acceptable Use Policy, and other documents that govern software and online services.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Services](https://img.shields.io/badge/services-15-blue)
 ![Audited](https://img.shields.io/badge/audited-0%2F15-lightgrey)
 
-This repo collects clauses in service agreements that can unfairly affect users: taking overly broad rights over data or content, limiting legal options, changing rules unilaterally, or creating risks that are invisible when a user clicks "Agree".
+Every day we click "Agree" on documents we never read. This list reads them, quotes the clauses that matter, and explains what they mean for users: overly broad licences over content, data used to train AI, legal options signed away, rules changed unilaterally, and other terms that deserve a second look.
 
-**Status:** the first 15 services are set; audits have not started. Every service page is still a skeleton listing official documents and areas to examine — **there are no findings yet**.
+**Status:** the first 15 services are set; audits have not started. Every service page lists its official documents and what will be examined — **there are no findings yet**.
 
-> Not legal advice. Terms and policies change; always check the official source and the access date.
+> Not legal advice. Terms change; each finding records the date it was checked and links to an archived copy.
 
-## Legend
+## Contents
 
-Severity:
+- [What counts as a red flag](#what-counts-as-a-red-flag)
+- [What we audit](#what-we-audit)
+- [Severity and status](#severity-and-status)
+- [Services](#services)
+- [What a finding looks like](#what-a-finding-looks-like)
+- [Next candidates](#next-candidates)
+- [Related resources](#related-resources)
+- [Contributing](#contributing)
+- [License](#license)
 
-- 🔴 **High** — gives up important user rights (data, content, legal access) broadly, or is hard to avoid.
-- 🟠 **Medium** — limits or shifts rights significantly, but an alternative exists or the impact is limited.
-- 🟡 **Low** — worth knowing; the impact is small or already common in the industry.
-- ⚪ **Note** — context or comparison, not a red flag.
+## What counts as a red flag
 
-Page status:
+A clause is listed when it is **explicit** in an official document, **has a real impact** on users, and is **disproportionate or unexpected** for the service. Typical forms:
 
-- 📋 **Not audited** — skeleton and list of official documents only.
-- 🔍 **In progress** — provisional findings that have not been reviewed yet.
-- ✅ **Complete** — audit reviewed; every finding has a quote, link, and archive.
+- a licence over user content broader than the service needs;
+- user data used to train AI models by default, with no clear opt-out;
+- terms, prices, or features changed unilaterally with little notice;
+- mandatory arbitration and class action waivers that limit legal options;
+- mass scanning of private content, or data shared with affiliates and third parties without a clear reason;
+- restrictions on software, output, or purchased content that are easy to miss.
+
+Strict-looking clauses are not automatically red flags. Licences needed for the service to function, security measures, and legal obligations are recorded as notes, not findings. Full criteria and the severity rubric: [docs/methodology.md](docs/methodology.md).
+
+## What we audit
+
+Not just Terms of Service. Depending on the service, an audit covers:
+
+| Document | What it usually governs |
+|---|---|
+| Terms of Service / Terms of Use | the core contract: accounts, acceptable use, liability, disputes |
+| Privacy Policy / Privacy Statement | what data is collected, why, for how long, and who it is shared with |
+| EULA / Software License Agreement | licence rights and restrictions for installed software |
+| Data Processing Addendum (DPA) | how business and API data is processed on the customer's behalf |
+| Acceptable Use Policy | what users may not do, and how it is enforced |
+| Additional / Service-Specific Terms | rules for individual products, regions, or account tiers |
+| Subscription & Refund Terms | billing, renewal, cancellation, refunds |
+| Developer / API Terms | rules for bots, apps, and integrations built on the service |
+
+Each service page lists the exact documents in scope, including consumer vs business terms and regional versions.
+
+## Severity and status
+
+**Severity**
+
+| Level | Meaning |
+|---|---|
+| 🔴 **High** | gives up important user rights (data, content, legal access) broadly, or is hard to avoid |
+| 🟠 **Medium** | limits or shifts rights significantly, but an alternative exists or the impact is limited |
+| 🟡 **Low** | worth knowing; the impact is small or already common in the industry |
+| ⚪ **Note** | context or comparison, not a red flag |
+
+**Page status**
+
+| Status | Meaning |
+|---|---|
+| 📋 **Not audited** | skeleton and list of official documents only |
+| 🔍 **In progress** | provisional findings that have not been reviewed yet |
+| ✅ **Complete** | audit reviewed; every finding has a quote, link, and archive |
 
 ## Services
 
@@ -73,6 +119,25 @@ Each service has its own page with official documents, initial audit focus, and 
 - **[Zoom](docs/companies/zoom.md)** · 📋 — Zoom Meetings/Workplace, AI Companion.
   Focus: meeting data for AI, recording retention, encryption, disputes.
 
+## What a finding looks like
+
+Every finding follows the same format so it can be checked:
+
+> ### RF-001 — Short, descriptive title
+>
+> - **Severity:** 🔴 High
+> - **Category:** AI & Model Training
+> - **Document & section:** Terms of Service — "Section X"
+> - **Original quote:** "..."
+> - **Why this is a red flag:** ...
+> - **Impact:** ...
+> - **Who is affected:** ...
+> - **Mitigation / notes:** ...
+> - **Accessed:** YYYY-MM-DD
+> - **Archive:** Wayback Machine link or local copy
+
+The full template is in [docs/service-template.md](docs/service-template.md).
+
 ## Next candidates
 
 Services considered for the next wave:
@@ -92,6 +157,11 @@ Services considered for the next wave:
 - **Epic Games / PlayStation / Xbox** — gaming store and service terms.
 - **Indonesian regional services** — GoTo (Gojek), Grab, Shopee, Tokopedia/TikTok Shop, Traveloka; important for local context.
 
+## Related resources
+
+- [ToS;DR](https://tosdr.org) — community ratings of terms of service and privacy policies.
+- [Privacy Guides](https://www.privacyguides.org) — practical privacy recommendations and tool comparisons.
+
 ## Contributing
 
 Contributions are welcome. In short:
@@ -100,8 +170,6 @@ Contributions are welcome. In short:
 2. Copy the [service template](docs/service-template.md) or open an existing service page under `docs/companies/`.
 3. Every finding needs: the original quote, an official link, access date, an archive link, the reason it is a red flag, and a severity level.
 4. Open a pull request.
-
-The criteria for a red flag and the severity rubric are in [docs/methodology.md](docs/methodology.md).
 
 ## License
 
