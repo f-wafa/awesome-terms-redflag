@@ -4,16 +4,22 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Services](https://img.shields.io/badge/services-15-blue)
-![Audited](https://img.shields.io/badge/audited-0%2F15-lightgrey)
+![AI-audited](https://img.shields.io/badge/AI--audited-15%2F15-orange)
+![Human review](https://img.shields.io/badge/human%20review-pending-yellow)
 
 Every day we click "Agree" on documents we never read. This list reads them, quotes the clauses that matter, and explains what they mean for users: overly broad licences over content, data used to train AI, legal options signed away, rules changed unilaterally, and other terms that deserve a second look.
 
-**Status:** the first 15 services are set; audits have not started. Every service page lists its official documents and what will be examined — **there are no findings yet**.
+## Project status
 
-> Not legal advice. Terms change; each finding records the date it was checked and links to an archived copy.
+> **Early stage — AI-audited, pending human review.**
+>
+> All 15 services now have a first audit pass, but this is an **early-stage project**. The findings were produced with **AI assistance** and have **not yet been fully verified by a human reviewer**. They can contain mistakes, outdated quotes, missed context, or severity calls that a human would grade differently. Manual audits by humans will be carried out **periodically** to check each page; until then every page is marked 🤖 **AI-audited — pending human review** and the status is not final.
+>
+> **Not legal advice.** Terms change frequently. Every finding records the date it was checked, quotes the original clause, and links to an archived copy where available — always confirm against the official document before relying on a finding.
 
 ## Contents
 
+- [Project status](#project-status)
 - [What counts as a red flag](#what-counts-as-a-red-flag)
 - [What we audit](#what-we-audit)
 - [Severity and status](#severity-and-status)
@@ -52,7 +58,7 @@ Not just Terms of Service. Depending on the service, an audit covers:
 | Subscription & Refund Terms | billing, renewal, cancellation, refunds |
 | Developer / API Terms | rules for bots, apps, and integrations built on the service |
 
-Each service page lists the exact documents in scope, including consumer vs business terms and regional versions.
+Each service page lists the exact documents in scope, including consumer vs business terms and regional versions. This first pass is not exhaustive: it focuses on the main consumer-facing documents for each service, with 2–4 findings per service, and notes what was left out.
 
 ## Severity and status
 
@@ -70,54 +76,49 @@ Each service page lists the exact documents in scope, including consumer vs busi
 | Status | Meaning |
 |---|---|
 | 📋 **Not audited** | skeleton and list of official documents only |
-| 🔍 **In progress** | provisional findings that have not been reviewed yet |
-| ✅ **Complete** | audit reviewed; every finding has a quote, link, and archive |
+| 🔍 **In progress** | draft findings not yet ready for review |
+| 🤖 **AI-audited** | first-pass findings produced with AI assistance; **pending human review** |
+| ✅ **Complete** | a human has reviewed the page; every finding has a quote, official link, and archive where available |
+
+Manual human review is planned periodically. A page moves from 🤖 to ✅ only after a person re-checks the quotes, links, versions, and severity ratings. The reviewer's name and date are recorded in the page's audit history.
 
 ## Services
 
-Each service has its own page with official documents, initial audit focus, and (eventually) findings.
+Each service has its own page with the official documents in scope, findings, notes, and audit history. All 15 pages are currently 🤖 **AI-audited — pending human review**.
 
 ### Big Tech & Infrastructure
 
-- **[Google](docs/companies/google.md)** · 📋 — Search, Android, Chrome, Workspace, Gemini.
-  Focus: data for AI training, retention, unilateral changes, dispute resolution.
-- **[Microsoft](docs/companies/microsoft.md)** · 📋 — Windows, Microsoft 365, Copilot, Azure.
-  Focus: consumer vs commercial data, AI terms, retention, disputes.
-- **[Apple](docs/companies/apple.md)** · 📋 — iCloud, App Store, Apple Media Services, Apple Intelligence.
-  Focus: content license, content processing, platform rules, arbitration.
-- **[Amazon](docs/companies/amazon.md)** · 📋 — Amazon.com, Prime, Alexa, AWS.
-  Focus: consumer vs AWS, data for ads/recommendations, arbitration.
-- **[NVIDIA](docs/companies/nvidia.md)** · 📋 — drivers/GeForce, GeForce NOW, CUDA, NVIDIA AI Enterprise.
-  Focus: telemetry, software license restrictions, AI & data center, license compliance.
+- **[Google](docs/companies/google.md)** · 🤖 AI-audited · 2 findings — Search, Android, Chrome, Gemini apps, Gemini API.
+- **[Microsoft](docs/companies/microsoft.md)** · 🤖 AI-audited · 4 findings — Windows, Microsoft 365 consumer, Copilot, Bing, Xbox.
+- **[Apple](docs/companies/apple.md)** · 🤖 AI-audited · 4 findings — iCloud, Apple Media Services, Applebot & AI models.
+- **[Amazon](docs/companies/amazon.md)** · 🤖 AI-audited · 3 findings — Amazon.com, Prime, Alexa, devices.
+- **[NVIDIA](docs/companies/nvidia.md)** · 🤖 AI-audited · 4 findings — GeForce NOW, NVIDIA software licence, CUDA, AI/AV data.
 
 ### AI
 
-- **[OpenAI](docs/companies/openai.md)** · 📋 — ChatGPT, API, Sora.
-  Focus: training data (consumer vs API), output ownership, retention, disputes.
-- **[Anthropic](docs/companies/anthropic.md)** · 📋 — Claude (consumer & commercial).
-  Focus: consumer vs commercial data split, output, AUP enforcement, disputes.
-- **[xAI / X](docs/companies/xai.md)** · 📋 — Grok, X.
-  Focus: X content for Grok training, Grok privacy, X–xAI relationship, arbitration.
+- **[OpenAI](docs/companies/openai.md)** · 🤖 AI-audited · 3 findings — ChatGPT, DALL·E, general services.
+- **[Anthropic](docs/companies/anthropic.md)** · 🤖 AI-audited · 4 findings — Claude consumer, Usage Policy, commercial terms.
+- **[X (Twitter) / xAI](docs/companies/xai.md)** · 🤖 AI-audited · 4 findings — X posts, Grok, SpaceXSI terms.
 
 ### Social & Community
 
-- **[Meta](docs/companies/meta.md)** · 📋 — Facebook, Instagram, WhatsApp, Threads, Meta AI.
-  Focus: content license, ads & tracking, AI training, data sharing across products.
-- **[TikTok](docs/companies/tiktok.md)** · 📋 — TikTok, TikTok Shop, TikTok LIVE.
-  Focus: data collection & transfers, ByteDance relationship, content license, arbitration by region.
-- **[Discord](docs/companies/discord.md)** · 📋 — Discord, Nitro, Developer/API.
-  Focus: message & voice retention, uploaded content license, arbitration, minimum age.
+- **[Meta](docs/companies/meta.md)** · 🤖 AI-audited · 3 findings — Facebook, Threads, Meta AI, WhatsApp.
+- **[TikTok](docs/companies/tiktok.md)** · 🤖 AI-audited · 3 findings — TikTok rest-of-world terms and privacy policy.
+- **[Discord](docs/companies/discord.md)** · 🤖 AI-audited · 3 findings — Discord servers, messages, content, privacy.
 
 ### Creativity, Entertainment & Communication
 
-- **[Adobe](docs/companies/adobe.md)** · 📋 — Creative Cloud, Acrobat, Firefly.
-  Focus: content analysis for AI, annual subscriptions & cancellation, arbitration.
-- **[Spotify](docs/companies/spotify.md)** · 📋 — Spotify Free & Premium.
-  Focus: listening & location data, ads, arbitration, price changes.
-- **[Valve (Steam)](docs/companies/valve.md)** · 📋 — Steam, Steam Community, Steamworks.
-  Focus: license not ownership, VAC/bans, refunds, arbitration & opt-out.
-- **[Zoom](docs/companies/zoom.md)** · 📋 — Zoom Meetings/Workplace, AI Companion.
-  Focus: meeting data for AI, recording retention, encryption, disputes.
+- **[Adobe](docs/companies/adobe.md)** · 🤖 AI-audited · 3 findings — Creative Cloud, Acrobat, subscriptions, cloud content.
+- **[Spotify](docs/companies/spotify.md)** · 🤖 AI-audited · 4 findings — Free & Premium, user content, privacy, AI.
+- **[Valve (Steam)](docs/companies/valve.md)** · 🤖 AI-audited · 4 findings — Steam, Community, Workshop, subscriptions.
+- **[Zoom](docs/companies/zoom.md)** · 🤖 AI-audited · 4 findings — Meetings, Workplace, AI features, subscriptions.
+
+Known gaps from this pass (see each page's Scope and Notes):
+
+- **Meta:** Instagram Terms of Use could not be loaded or archived on the audit date and were not audited.
+- **Business / enterprise terms** (Google Workspace and Cloud, Microsoft Product Terms, AWS, Anthropic Commercial/DPA, OpenAI DPA, Adobe enterprise) are listed for context only or left for a later pass.
+- **Regional versions** (EU/UK/EEA, US state supplements, India, etc.) were not audited systematically; the main global English or U.S. pages were used.
+- Some pages have no Wayback snapshot for their current version; this is noted on the page with the closest snapshot or live link.
 
 ## What a finding looks like
 
@@ -129,14 +130,15 @@ Every finding follows the same format so it can be checked:
 > - **Category:** AI & Model Training
 > - **Document & section:** Terms of Service — "Section X"
 > - **Original quote:** "..."
+> - **Translation (unofficial):** plain-English explanation (this repo is English-only; quotes stay in their original language)
 > - **Why this is a red flag:** ...
 > - **Impact:** ...
 > - **Who is affected:** ...
 > - **Mitigation / notes:** ...
 > - **Accessed:** YYYY-MM-DD
-> - **Archive:** Wayback Machine link or local copy
+> - **Archive:** Wayback Machine link or a note explaining why none is available
 
-The full template is in [docs/service-template.md](docs/service-template.md).
+The field names, severity levels, and categories are defined in [docs/methodology.md](docs/methodology.md). The full page template is in [docs/service-template.md](docs/service-template.md).
 
 ## Next candidates
 
@@ -164,13 +166,16 @@ Services considered for the next wave:
 
 ## Contributing
 
-Contributions are welcome. In short:
+Contributions are welcome, especially **human review** of the current AI-assisted findings. In short:
 
 1. Read the [methodology](docs/methodology.md) and the [contributing guide](CONTRIBUTING.md).
 2. Copy the [service template](docs/service-template.md) or open an existing service page under `docs/companies/`.
-3. Every finding needs: the original quote, an official link, access date, an archive link, the reason it is a red flag, and a severity level.
-4. Open a pull request.
+3. Every finding needs: the original quote, an official link, access date, an archive link where available, the reason it is a red flag, and a severity level.
+4. To review an AI-audited page, verify the quote against the official document, check the version date, confirm the archive link, and reconsider the severity; then update the page status and audit history.
+5. Open a pull request.
 
 ## License
 
-Not set yet. Proposal: CC BY 4.0 for content.
+[MIT](LICENSE) © 2026 Faiz.
+
+The audit text is provided for information only and is not legal advice.

@@ -2,6 +2,8 @@
 
 This document explains what counts as a red flag, how severity is assessed, and how an audit is done. The goal is for two different contributors to reach roughly the same assessment for the same clause.
 
+> **Early-stage status:** this project is at an early stage. The first 15 pages were produced in an AI-assisted pass and are marked 🤖 **AI-audited — pending human review**. They may contain errors. Periodic manual audits by humans are planned to verify quotes, versions, links, and severity; only after that does a page become ✅ **Complete**.
+
 ## 1. Defining a red flag
 
 A clause is recorded as a **red flag** if it meets all of the following:
@@ -49,11 +51,11 @@ If you are torn between two levels, choose the lower one and explain why in the 
 2. **Collect the documents** — take official links from the vendor's site or legal hub. Do not use third-party links.
 3. **Archive** — save a Wayback Machine link (or a copy under `archive/<service>/<date>-<document>`) and record the access date. Documents can change without notice.
 4. **Record the version** — the effective date/version if the document states one.
-5. **Mark clauses** — read with the questions in "Initial audit focus" as a guide, then look for issues beyond that list.
+5. **Mark clauses** — read the documents against the page's Scope and the questions in "Initial audit focus" (if present), then look for issues beyond that list.
 6. **Compare** — compare consumer and business versions, or other regional versions, where relevant. Differences between documents are where red flags often hide.
 7. **Write the finding** — one finding per issue. Do not bundle several unrelated clauses into one large finding.
-8. **Review** — another contributor checks the quote, links, archive, and severity.
-9. **Update status** — 📋 → 🔍 → ✅ once reviewed.
+8. **Review** — an AI-assisted pass produces draft findings under 🤖 AI-audited (pending human review). Another contributor, or a scheduled manual review, then checks the quote, links, archive, and severity.
+9. **Update status** — 📋 Not audited → 🔍 In progress → 🤖 AI-audited, pending human review → ✅ Complete (human-reviewed). Record the reviewer and date in the page's audit history.
 
 ## 5. Finding format
 
@@ -68,6 +70,8 @@ Use the format in [service-template.md](service-template.md). The principles:
 ## 6. Limitations
 
 - Terms change. Every finding is tied to its access date; update it when the document changes.
-- English translations are not official translations.
+- This repository is English-only. Quotes stay in the document's original language; "Translation (unofficial)" is a plain-English paraphrase, not an official translation.
 - This audit does not provide legal advice. For legal or business decisions, consult a lawyer.
 - Severity is an editorial judgement, not a legal measure.
+- AI-assisted findings can contain mistakes, miss context, or overstate a clause. Every page marked 🤖 AI-audited is pending human review; do not cite an AI-audited finding as a definitive statement without checking the quoted source.
+- Some official documents block automated access or are served through scripts. Where a page could not be retrieved or archived, the service page records that limitation instead of guessing.

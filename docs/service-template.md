@@ -2,6 +2,12 @@
 Service page template.
 Copy this file to docs/companies/<service>.md and fill in each section.
 Remove this comment once the page is created.
+
+Page status values:
+  📋 Not audited — skeleton and official documents only
+  🔍 In progress — draft findings, not ready for review
+  🤖 AI-audited — AI-assisted findings, pending human review
+  ✅ Complete — human-reviewed; quote, version, link and archive checked
 -->
 
 # Service Name
@@ -40,7 +46,7 @@ Copy the block below for each finding. One finding per issue.
 - **Document & section:** [Document name](https://...) — "Section X / Heading"
 - **Original quote:**
   > "..."
-- **Translation (unofficial):** ...
+- **Translation (unofficial):** plain-English paraphrase (not an official translation; the repo is English-only)
 - **Why this is a red flag:** ...
 - **Impact:** ...
 - **Who is affected:** ...
