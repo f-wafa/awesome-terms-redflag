@@ -1,3 +1,5 @@
+![Built with AI assistance](https://img.shields.io/badge/%F0%9F%A4%96-Built%20with%20AI%20assistance-121214?style=flat-square&labelColor=f0a03c)
+
 # Awesome Terms & Privacy Red Flags
 
 > A curated list of red flags in the agreements we accept: Terms of Service, Privacy Policy, EULA, DPA, Acceptable Use Policy, and other documents that govern software and online services.
