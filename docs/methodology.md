@@ -1,5 +1,7 @@
 # Methodology
 
+> **Archived:** this project is no longer maintained. The human review described below was never carried out; the pages remain AI-assisted drafts that were never reviewed by a human and are not legal advice. This document is kept for historical reference only.
+
 This document explains what counts as a red flag, how severity is assessed, and how an audit is done. The goal is for two different contributors to reach roughly the same assessment for the same clause.
 
 > **Early-stage status:** this project is at an early stage. The first 15 pages were produced in an AI-assisted pass and are marked 🤖 **AI-audited — pending human review**. They may contain errors. Periodic manual audits by humans are planned to verify quotes, versions, links, and severity; only after that does a page become ✅ **Complete**.

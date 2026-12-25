@@ -1,23 +1,25 @@
 ![Built with AI assistance](https://img.shields.io/badge/%F0%9F%A4%96-Built%20with%20AI%20assistance-121214?style=flat-square&labelColor=f0a03c)
 
+> [!WARNING]
+> **Archived - no longer maintained.** This repository is kept for historical reference only. Its pages are **AI-assisted drafts that were never reviewed by a human**, so they may contain mistakes, outdated quotes, or missed context, and they are **not legal advice**. Do not cite them as a definitive statement. See [Project status](#project-status).
+
 # Awesome Terms & Privacy Red Flags
 
 > A curated list of red flags in the agreements we accept: Terms of Service, Privacy Policy, EULA, DPA, Acceptable Use Policy, and other documents that govern software and online services.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Status](https://img.shields.io/badge/status-archived-lightgrey)
 ![Services](https://img.shields.io/badge/services-15-blue)
-![AI-audited](https://img.shields.io/badge/AI--audited-15%2F15-orange)
-![Human review](https://img.shields.io/badge/human%20review-pending-yellow)
+![Human review](https://img.shields.io/badge/human%20review-not%20done-red)
 
 Every day we click "Agree" on documents we never read. This list reads them, quotes the clauses that matter, and explains what they mean for users: overly broad licences over content, data used to train AI, legal options signed away, rules changed unilaterally, and other terms that deserve a second look.
 
 ## Project status
 
-> **Early stage — AI-audited, pending human review.**
+> **Archived — this project has been discontinued.**
 >
-> All 15 services now have a first audit pass, but this is an **early-stage project**. The findings were produced with **AI assistance** and have **not yet been fully verified by a human reviewer**. They can contain mistakes, outdated quotes, missed context, or severity calls that a human would grade differently. Manual audits by humans will be carried out **periodically** to check each page; until then every page is marked 🤖 **AI-audited — pending human review** and the status is not final.
+> This repository started as an experiment: 15 service pages produced in an AI-assisted pass and marked 🤖 **AI-audited — pending human review**. The planned human review never happened and will not be carried out. The pages are left as they were for historical reference only. They can contain mistakes, outdated quotes, missed context, or severity calls that a human would grade differently, and they are not being corrected or updated.
 >
-> **Not legal advice.** Terms change frequently. Every finding records the date it was checked, quotes the original clause, and links to an archived copy where available — always confirm against the official document before relying on a finding.
+> **Not legal advice.** The findings are informational drafts only. Always confirm against the official document, or consult a qualified professional, before relying on any clause.
 
 ## Contents
 
@@ -144,7 +146,7 @@ The field names, severity levels, and categories are defined in [docs/methodolog
 
 ## Next candidates
 
-Services considered for the next wave:
+Services that were considered for a next wave (never pursued; the project is archived):
 
 - **GitHub** — developer terms, Copilot, model training on public repos, DMCA.
 - **Cloudflare** — Terms of Service, AI crawler policy, privacy.
@@ -168,13 +170,7 @@ Services considered for the next wave:
 
 ## Contributing
 
-Contributions are welcome, especially **human review** of the current AI-assisted findings. In short:
-
-1. Read the [methodology](docs/methodology.md) and the [contributing guide](CONTRIBUTING.md).
-2. Copy the [service template](docs/service-template.md) or open an existing service page under `docs/companies/`.
-3. Every finding needs: the original quote, an official link, access date, an archive link where available, the reason it is a red flag, and a severity level.
-4. To review an AI-audited page, verify the quote against the official document, check the version date, confirm the archive link, and reconsider the severity; then update the page status and audit history.
-5. Open a pull request.
+This project is archived and **not accepting contributions**. The human review that the contributing guide describes was never carried out. The guide, [methodology](docs/methodology.md), and [service template](docs/service-template.md) remain in the repository for historical reference only.
 
 ## License
 

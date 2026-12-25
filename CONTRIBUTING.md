@@ -1,5 +1,7 @@
 # Contributing
 
+> **Archived:** this project is no longer maintained and is not accepting contributions. The findings are AI-assisted drafts that were never human-reviewed, and they are not legal advice. This guide is kept for historical reference only.
+
 Thanks for your interest in helping. This repo curates claims about clauses in service agreements, so the evidence bar is high: **every finding must be traceable to the original clause**.
 
 ## Principles
